@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DBMS Lab — All 10 Practicals</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', sans-serif; background: #f4f6f8; color: #2C2C2A; }
+  header { background: #0F6E56; color: white; padding: 2rem 1.5rem; text-align: center; }
+  header h1 { font-size: 1.8rem; font-weight: 700; }
+  header p { font-size: 0.95rem; opacity: 0.85; margin-top: 6px; }
+  .badge { display: inline-block; background: rgba(255,255,255,0.2); border-radius: 20px; padding: 3px 14px; font-size: 0.8rem; margin-top: 10px; }
+  .container { max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem; }
+  .download-card { background: white; border-radius: 14px; border: 1.5px solid #1D9E75; padding: 2rem; text-align: center; margin-bottom: 2rem; box-shadow: 0 2px 12px rgba(15,110,86,0.08); }
+  .download-card h2 { font-size: 1.2rem; color: #085041; margin-bottom: 8px; }
+  .download-card p { font-size: 0.9rem; color: #5F5E5A; margin-bottom: 1.5rem; }
+  .btn-download { display: inline-block; background: #0F6E56; color: white; padding: 14px 36px; border-radius: 8px; text-decoration: none; font-size: 1rem; font-weight: 600; transition: background 0.2s; }
+  .btn-download:hover { background: #085041; }
+  .btn-secondary { display: inline-block; background: transparent; color: #0F6E56; border: 1.5px solid #0F6E56; padding: 10px 24px; border-radius: 8px; text-decoration: none; font-size: 0.9rem; margin-left: 12px; transition: all 0.2s; }
+  .btn-secondary:hover { background: #E1F5EE; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+  .card { background: white; border-radius: 10px; padding: 1.2rem; border: 0.5px solid #D3D1C7; }
+  .card .num { font-size: 0.75rem; color: #0F6E56; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+  .card h3 { font-size: 0.95rem; font-weight: 600; color: #2C2C2A; margin: 4px 0 6px; }
+  .card p { font-size: 0.82rem; color: #5F5E5A; line-height: 1.5; }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+  .tag { font-size: 0.7rem; background: #E1F5EE; color: #085041; padding: 2px 8px; border-radius: 4px; }
+  .section-title { font-size: 1rem; font-weight: 600; color: #085041; margin-bottom: 1rem; display: flex; align-items: center; gap: 8px; }
+  .section-title::after { content:''; flex:1; height:1px; background:#D3D1C7; }
+  .how-to { background: white; border-radius: 10px; padding: 1.5rem; border: 0.5px solid #D3D1C7; margin-bottom: 2rem; }
+  .how-to ol { padding-left: 1.2rem; }
+  .how-to li { font-size: 0.9rem; color: #444441; line-height: 2; }
+  .how-to li strong { color: #0F6E56; }
+  .note { background: #FAEEDA; border-left: 3px solid #EF9F27; border-radius: 0 8px 8px 0; padding: 10px 14px; font-size: 0.85rem; color: #633806; margin-bottom: 2rem; }
+  footer { text-align: center; padding: 2rem; font-size: 0.8rem; color: #888780; border-top: 0.5px solid #D3D1C7; background: white; margin-top: 2rem; }
+  code { background: #2C2C2A; color: #C0DD97; padding: 2px 7px; border-radius: 4px; font-size: 0.8rem; font-family: 'Courier New', monospace; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>DBMS Laboratory</h1>
+  <p>School of Engineering and Technology, Sanjivani University — Department of AIML</p>
+  <div class="badge">All 10 Practicals — MySQL + MongoDB</div>
+</header>
+
+<div class="container">
+
+  <div class="download-card">
+    <h2>Download All 10 Practical Codes — PDF</h2>
+    <p>Complete SQL and MongoDB code for all 10 practicals. Ready to use on XAMPP / phpMyAdmin.</p>
+    <a href="DBMS_All_10_Practicals.pdf" download class="btn-download">Download PDF</a>
+    <a href="DBMS_All_10_Practicals.pdf" target="_blank" class="btn-secondary">View Online</a>
+  </div>
+
+  <div class="section-title">All 10 Practicals</div>
+  <div class="grid">
+    <div class="card">
+      <div class="num">Practical 1</div>
+      <h3>MySQL Setup &amp; Basic DML</h3>
+      <p>Create database, table, insert, update, delete and select records.</p>
+      <div class="tags"><span class="tag">INSERT</span><span class="tag">UPDATE</span><span class="tag">DELETE</span><span class="tag">SELECT</span></div>
+    </div>
+    <div class="card">
+      <div class="num">Practical 2</div>
+      <h3>Roadway Travel Management</h3>
+      <p>ER Diagram with 3 tables — Customer, TravelRoute, Booking — and JOIN query.</p>
+      <div class="tags"><span class="tag">FOREIGN KEY</span><span class="tag">JOIN</span></div>
+    </div>
+    <div class="card">
+      <div class="num">Practical 3</div>
+      <h3>Multiple Data Types</h3>
+      <p>EmployeeInfo table using INT, VARCHAR, DECIMAL, DATE, BOOLEAN.</p>
+      <div class="tags"><span class="tag">INT</span><span class="tag">DATE</span><span class="tag">BOOLEAN</span></div>
+    </div>
+    <div class="card">
+      <div class="num">Practical 4</div>
+      <h3>Constraints</h3>
+      <p>Primary Key, Foreign Key, Unique — valid and invalid data testing.</p>
+      <div class="tags"><span class="tag">PRIMARY KEY</span><span class="tag">UNIQUE</span></div>
+    </div>
+    <div class="card">
+      <div class="num">Practical 5</div>
+      <h3>Integrity Constraints</h3>
+      <p>NOT NULL, CHECK, DEFAULT on Customer table with violation tests.</p>
+      <div class="tags"><span class="tag">NOT NULL</span><span class="tag">CHECK</span><span class="tag">DEFAULT</span></div>
+    </div>
+    <div class="card">
+      <div class="num">Practical 6</div>
+      <h3>DDL + DML Commands</h3>
+      <p>CREATE, ALTER, DROP (DDL) and INSERT, UPDATE, DELETE, SELECT (DML).</p>
+      <div class="tags"><span class="tag">DDL</span><span class="tag">DML</span><span class="tag">ALTER</span></div>
+    </div>
+    <div class="card">
+      <div class="num">Practical 7</div>
+      <h3>Normalization</h3>
+      <p>Step-by-step from unnormalized to 1NF, 2NF, 3NF, and BCNF.</p>
+      <div class="tags"><span class="tag">1NF</span><span class="tag">2NF</span><span class="tag">3NF</span><span class="tag">BCNF</span></div>
+    </div>
+    <div class="card">
+      <div class="num">Practical 8</div>
+      <h3>Aggregate Functions</h3>
+      <p>COUNT, SUM, AVG, MIN, MAX and GROUP BY on a Sales table.</p>
+      <div class="tags"><span class="tag">COUNT</span><span class="tag">SUM</span><span class="tag">GROUP BY</span></div>
+    </div>
+    <div class="card">
+      <div class="num">Practical 9</div>
+      <h3>PL/SQL Grade Calculator</h3>
+      <p>Stored procedure with cursor to calculate grades for 10 students.</p>
+      <div class="tags"><span class="tag">PROCEDURE</span><span class="tag">CURSOR</span><span class="tag">IF-ELSE</span></div>
+    </div>
+    <div class="card">
+      <div class="num">Practical 10</div>
+      <h3>MongoDB — 5 Queries</h3>
+      <p>insertMany, find, updateOne, deleteOne, countDocuments.</p>
+      <div class="tags"><span class="tag">NoSQL</span><span class="tag">insertMany</span><span class="tag">find</span></div>
+    </div>
+  </div>
+
+  <div class="section-title">How to use from another PC</div>
+  <div class="how-to">
+    <ol>
+      <li>On this PC — click <strong>Download PDF</strong> above and save the file</li>
+      <li>Upload the PDF to <strong>Google Drive</strong> or <strong>WhatsApp</strong> to yourself</li>
+      <li>On the other PC — open Google Drive / WhatsApp and download it</li>
+      <li>Open phpMyAdmin → SQL tab → copy each practical's code → click Go</li>
+    </ol>
+  </div>
+
+  <div class="note">
+    For Practical 9 — always run <code>DROP PROCEDURE IF EXISTS AssignGrades;</code> before creating the procedure. For Practical 10, MongoDB queries run in mongosh or MongoDB Compass Shell, not in phpMyAdmin.
+  </div>
+
+</div>
+
+<footer>
+  DBMS Lab — Sanjivani University, Department of AIML &nbsp;|&nbsp; All 10 Practicals
+</footer>
+
+</body>
+</html>
